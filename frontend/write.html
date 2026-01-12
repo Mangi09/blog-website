@@ -1,0 +1,17 @@
+<input id="title" placeholder="Title">
+<textarea id="story"></textarea>
+<button onclick="publish()">Publish</button>
+
+<script>
+function publish(){
+ fetch("http://localhost:5000/api/blogs",{
+   method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({
+     title: title.value,
+     story: story.value,
+     author:"You"
+   })
+ })
+}
+</script>

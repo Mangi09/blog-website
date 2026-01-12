@@ -1,0 +1,23 @@
+body {
+  font-family: Georgia;
+  background: #fafafa;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.feed {
+  width: 60%;
+  margin: auto;
+}
+
+.blog {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  cursor: pointer;
+}
